@@ -14,23 +14,23 @@ class AnkkaFlow < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.5.0/ankka-flow-cli-0.5.0-macos-arm64.tar.gz"
-      sha256 "0ab217a6f0e6adf3bce97ef9547de0ce2131056b0309ccd95bca7eb6ae57299f" # macos-arm64
+      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.6.0/ankka-flow-cli-0.6.0-macos-arm64.tar.gz"
+      sha256 "4928a1958af8041ca8efdf2443d45bf8da8831003bebb574dbb162a861f5a601" # macos-arm64
     end
     on_intel do
-      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.5.0/ankka-flow-cli-0.5.0-macos-x64.tar.gz"
-      sha256 "0de312849848e6116d1943b35917326f827f0c5dd0a60ff96e9c5e15a83dffbb" # macos-x64
+      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.6.0/ankka-flow-cli-0.6.0-macos-x64.tar.gz"
+      sha256 "9b29d67741e574c17127e6772dc37099c713f6a4c18d6d0a27e4edeb803e8c1e" # macos-x64
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.5.0/ankka-flow-cli-0.5.0-linux-arm64.tar.gz"
-      sha256 "96f8e8f3a0a9e1d01b9fe2ec97d89824e70c87cc8be6599cef2799f2ee7a443f" # linux-arm64
+      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.6.0/ankka-flow-cli-0.6.0-linux-arm64.tar.gz"
+      sha256 "7e13d1cbfb12ba9e92d273d5d6d4e245fdd551cfa6613fd6c33f80ceb8e00311" # linux-arm64
     end
     on_intel do
-      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.5.0/ankka-flow-cli-0.5.0-linux-x64.tar.gz"
-      sha256 "865195c2823ac9967f63118b8e2713f6463ae96bb432deb563cc863fa97639ba" # linux-x64
+      url "https://github.com/thinkmorestupidless/ankka-flow/releases/download/v0.6.0/ankka-flow-cli-0.6.0-linux-x64.tar.gz"
+      sha256 "32f15810ec5f61ef5a82bbd09081f108c6eda4c6310720a6d4d9b460d685f07a" # linux-x64
     end
   end
 
