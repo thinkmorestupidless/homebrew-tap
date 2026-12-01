@@ -15,22 +15,22 @@ class Ankka < Formula
   on_macos do
     on_arm do
       url "https://github.com/thinkmorestupidless/ankka/releases/download/v#{version}/ankka-cli-#{version}-macos-arm64.tar.gz"
-      sha256 "bde9497b63d6677fab861b2228f3acb4624777c78bb59b0ef21a4ea94f1790ca" # macos-arm64
+      sha256 "149d2bdb126fef68f06e870c7e4520ee499de5122cce1f7b81aa25061613dc7d" # macos-arm64
     end
     on_intel do
       url "https://github.com/thinkmorestupidless/ankka/releases/download/v#{version}/ankka-cli-#{version}-macos-x64.tar.gz"
-      sha256 "1408eedc82c6af25a4e72cf5b60bc087eb119ccbeca69c00c04dc734ec57bc37" # macos-x64
+      sha256 "9c3a69f97e1264c2e6e71d3db76c8df42cbdb4e3a84eab8b62f045bebd3e2d96" # macos-x64
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/thinkmorestupidless/ankka/releases/download/v#{version}/ankka-cli-#{version}-linux-arm64.tar.gz"
-      sha256 "9a229c4b820bb80618d46cb7aa7e22a55527690ac3ec91ad3b5c941426571d8e" # linux-arm64
+      sha256 "a9bb5b77f377bc4dbb1fac9aa0815e1a58c1900b1ad0d26b0c6292e126a133d8" # linux-arm64
     end
     on_intel do
       url "https://github.com/thinkmorestupidless/ankka/releases/download/v#{version}/ankka-cli-#{version}-linux-x64.tar.gz"
-      sha256 "356769a76b7f87cccf079eb102bc85fd67e5d98085f27c0ce1e0f8657970eb5f" # linux-x64
+      sha256 "cebe9efa67d3fe87388d162d23a882a6d6fd3dd0f1f2fa2c1526004f0204d7e5" # linux-x64
     end
   end
 
